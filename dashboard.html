@@ -4,6 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Campus | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -22,33 +23,34 @@
 
     <hr>
 
+
     <main>
 
+        <h2>Club Management Dashboard</h2>
+
+        <div class="statistics">
+
+            <div class="stat-card">
+                <h3>Total Clubs</h3>
+                <p>36</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Events</h3>
+                <p>3</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Total Registrations</h3>
+                <p>97</p>
+            </div>
+
+        </div>
+
         <section>
-            <h2>Club Management Dashboard</h2>
+            <h2>Event Overview</h2>
 
-            <p>
-                Monitor student club activities
-                and event registrations.
-            </p>
-        </section>
-
-        <hr>
-
-        <section>
-            <h2>Platform Overview</h2>
-
-            <h3>Total Clubs: 6</h3>
-            <h3>Total Events: 3</h3>
-            <h3>Total Registrations: 97</h3>
-        </section>
-
-        <hr>
-
-        <section>
-            <h2>Event Participation</h2>
-
-            <table border="1">
+            <table>
                 <thead>
                     <tr>
                         <th>Event Name</th>
@@ -87,35 +89,21 @@
             </table>
         </section>
 
-        <hr>
+        <section class="capacity">
+            <h2>Event Capacity</h2>
 
-        <section>
-            <h2>Participation Rates</h2>
-
-            <p>Entrepreneurship Workshop: 35%</p>
+            <p>Entrepreneurship Workshop (35/100)</p>
             <progress value="35" max="100"></progress>
 
-            <p>Artificial Intelligence: 52.5%</p>
+            <p>Artificial Intelligence (42/80)</p>
             <progress value="42" max="80"></progress>
 
-            <p>Sailing Experience Day: 50%</p>
+            <p>Sailing Experience Day (20/40)</p>
             <progress value="20" max="40"></progress>
         </section>
 
-        <hr>
-
-        <section>
-            <h2>Future Features</h2>
-
-            <ul>
-                <li>Create and manage events</li>
-                <li>View registered students</li>
-                <li>Track real-time participation</li>
-                <li>Manage student clubs</li>
-            </ul>
-        </section>
-
     </main>
+
 
     <hr>
 

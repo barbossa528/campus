@@ -1,0 +1,314 @@
+
+/* General Settings */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333333;
+    margin: 0;
+    line-height: 1.5;
+}
+
+/* Header */
+
+header {
+    background-color: #19364d;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+    header h1 {
+        font-size: 32px;
+        margin: 0;
+    }
+
+    header p {
+        font-size: 16px;
+    }
+
+/* Navigation */
+
+nav {
+    background-color: #294b63;
+    padding: 12px;
+    text-align: center;
+}
+
+    nav a {
+        color: white;
+        text-decoration: none;
+        margin: 10px;
+    }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+/* Main Content */
+
+main {
+    width: 90%;
+    margin: 20px auto;
+}
+
+section {
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    color: #19364d;
+}
+
+h3 {
+    color: #294b63;
+}
+
+/* Links */
+
+main a {
+    color: #294b63;
+}
+
+    main a:hover {
+        color: #19364d;
+    }
+
+/* Buttons */
+
+button {
+    background-color: #19364d;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-size: 14px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+    button:hover {
+        background-color: #294b63;
+    }
+
+/* Tables */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #19364d;
+    color: white;
+}
+
+th, td {
+    border: 1px solid #cccccc;
+    padding: 10px;
+    text-align: left;
+}
+
+/* Progress Bars */
+
+progress {
+    width: 80%;
+    height: 20px;
+}
+
+/* Footer */
+
+footer {
+    background-color: #19364d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Separators */
+
+hr {
+    display: none;
+}
+
+/* Home Page */
+
+.welcome {
+    background-color: #e8eef2;
+    text-align: center;
+    padding: 40px;
+}
+
+    .welcome h2 {
+        font-size: 30px;
+    }
+
+.explore-button {
+    display: inline-block;
+    background-color: #19364d;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+}
+
+    .explore-button:hover {
+        background-color: #294b63;
+        color: white;
+    }
+
+/* Features */
+
+.features {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.feature {
+    flex: 1;
+    min-width: 220px;
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 20px;
+}
+
+    .feature h3 {
+        margin-top: 0;
+    }
+
+/* Events Page */
+
+.events {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.event-card {
+    flex: 1;
+    min-width: 220px;
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 20px;
+}
+
+    .event-card h3 {
+        color: #19364d;
+        margin-top: 0;
+    }
+
+    .event-card p {
+        font-size: 15px;
+    }
+
+    .event-card button {
+        width: 100%;
+        margin-top: 10px;
+    }
+
+/* Clubs Page */
+
+.club-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    background-color: transparent;
+    border: none;
+    padding: 0;
+}
+
+.club-card {
+    width: calc((100% - 40px) / 3);
+    box-sizing: border-box;
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 20px;
+}
+
+    .club-card h3 {
+        color: #19364d;
+        font-size: 18px;
+        margin-top: 0;
+    }
+
+    .club-card p {
+        font-size: 14px;
+    }
+
+    .club-card a {
+        font-size: 14px;
+    }
+
+    .club-card:hover {
+        background-color: #e8eef2;
+    }
+
+/* Mobile Clubs */
+
+@media (max-width: 900px) {
+    .club-card {
+        width: calc((100% - 20px) / 2);
+    }
+}
+
+@media (max-width: 600px) {
+    .club-card {
+        width: 100%;
+    }
+}
+
+/* Dashboard Page */
+
+.statistics {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 20px;
+}
+
+.stat-card {
+    flex: 1;
+    min-width: 180px;
+    background-color: white;
+    border: 1px solid #cccccc;
+    padding: 20px;
+    text-align: center;
+}
+
+    .stat-card h3 {
+        font-size: 16px;
+        margin: 0;
+    }
+
+    .stat-card p {
+        font-size: 32px;
+        font-weight: bold;
+        color: #19364d;
+        margin: 10px 0;
+    }
+
+/* Dashboard Table */
+
+tbody tr:nth-child(even) {
+    background-color: #e8eef2;
+}
+
+tbody tr:hover {
+    background-color: #dce5eb;
+}
+
+/* Event Capacity */
+
+.capacity progress {
+    width: 100%;
+    height: 20px;
+    accent-color: #294b63;
+}
+
+.capacity p {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
