@@ -182,17 +182,20 @@ hr {
 /* Events Page */
 
 .events {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 20px;
 }
 
 .event-card {
-    flex: 1;
-    min-width: 220px;
+    min-width: 0;
     background-color: white;
     border: 1px solid #cccccc;
     padding: 20px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
 }
 
     .event-card h3 {
@@ -311,4 +314,260 @@ tbody tr:hover {
 .capacity p {
     font-size: 14px;
     margin-bottom: 5px;
+}
+
+/* Club Logos and Descriptions */
+
+.float-left {
+    float: left;
+    margin-right: 10px;
+    margin-bottom: 5px;
+}
+
+.text-image-container img {
+    width: 80px;
+    height: auto;
+}
+
+.text-image-container p {
+    text-align: justify;
+    font-size: 14px;
+    margin-top: 0;
+}
+
+.text-image-container {
+    display: flow-root;
+}
+
+/* Campus Image Slider */
+
+.slider {
+    position: relative;
+    width: 100%;
+    max-width: 1920px;
+    margin: 0 auto 30px;
+    overflow: hidden;
+}
+
+    .slider img {
+        width: 100%;
+        aspect-ratio: 1920 / 800;
+        object-fit: cover;
+        display: block;
+    }
+
+    .slider button {
+        position: absolute;
+        top: 50%;
+        transform: translateY(-50%);
+        background-color: #19364d;
+        color: white;
+        font-size: 24px;
+        padding: 15px;
+        cursor: pointer;
+    }
+
+.prev {
+    left: 10px;
+}
+
+.next {
+    right: 10px;
+}
+
+.slider button:hover {
+    background-color: #294b63;
+}
+
+/* Event Images */
+
+.event-card img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 15px;
+    border-radius: 4px;
+}
+
+/* Interactive Campus Map */
+
+.campus-map-layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+.campus-map-image {
+    width: 414px;
+    flex-shrink: 0;
+}
+
+    .campus-map-image img {
+        width: 414px;
+        height: 585px;
+        display: block;
+        border: 1px solid #cccccc;
+    }
+
+.campus-map-panel {
+    flex: 1;
+    background-color: #e8eef2;
+    padding: 20px;
+    border: 1px solid #cccccc;
+}
+
+    .campus-map-panel h3 {
+        margin-top: 0;
+    }
+
+.map-area-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#map-info {
+    background-color: white;
+    padding: 20px;
+    min-height: 150px;
+    border: 1px solid #cccccc;
+}
+
+    #map-info a {
+        color: #19364d;
+    }
+
+.event-card:target {
+    border: 2px solid #19364d;
+    background-color: #e8eef2;
+}
+
+/* Event Registration */
+
+.join-event {
+    margin-top: auto;
+}
+
+    .join-event[disabled] {
+        background-color: #999999;
+        cursor: not-allowed;
+    }
+
+    .join-event:not([disabled]):hover {
+        background-color: #294b63;
+    }
+
+.participant-count {
+    font-weight: bold;
+}
+
+/* Joined Event Button */
+
+.join-event.joined {
+    background-color: #28a745;
+    color: white;
+}
+
+    .join-event.joined:hover {
+        background-color: #218838;
+    }
+
+/* Campus Logo */
+
+.campus-logo {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Vibrant Blue Campus Theme */
+
+header,
+footer {
+    background-color: #005b9f;
+}
+
+nav {
+    background-color: #0077c8;
+}
+
+h2,
+h3,
+.event-card h3,
+.club-card h3,
+.stat-card p {
+    color: #005b9f;
+}
+
+main a,
+#map-info a {
+    color: #0077c8;
+}
+
+    main a:hover {
+        color: #005b9f;
+    }
+
+.welcome,
+.campus-map-panel {
+    background-color: #e5f3ff;
+}
+
+.club-card:hover,
+.event-card:target {
+    background-color: #e5f3ff;
+}
+
+.event-card:target {
+    border-color: #008fe0;
+}
+
+th {
+    background-color: #0077c8;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #e5f3ff;
+}
+
+tbody tr:hover {
+    background-color: #cce7ff;
+}
+
+.capacity progress {
+    accent-color: #0077c8;
+}
+
+/* Dark Gray Buttons */
+
+button,
+.explore-button,
+.slider button {
+    background-color: #343a40;
+    color: white;
+}
+
+    button:hover,
+    .explore-button:hover,
+    .slider button:hover {
+        background-color: #212529;
+        color: white;
+    }
+
+.join-event.joined {
+    background-color: #28a745;
+}
+
+    .join-event.joined:not([disabled]):hover {
+        background-color: #218838;
+    }
+
+.join-event[disabled] {
+    background-color: #999999;
 }

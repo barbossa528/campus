@@ -9,7 +9,13 @@
 <body>
 
     <header>
-        <h1>Campus</h1>
+        <h1>
+            <a href="index.html">
+                <img src="images/campus-logo.png"
+                     alt="Campus"
+                     class="campus-logo">
+            </a>
+        </h1>
         <p>Discover. Connect. Participate.</p>
 
         <nav>
@@ -24,6 +30,23 @@
 
 
     <main>
+        <!-- Campus Image Slider -->
+
+        <div class="slider">
+
+            <img id="slider-image"
+                 src="images/campus/campus1.jpg"
+                 alt="Piri Reis University Campus">
+
+            <button id="prev-slide" class="prev">
+                &#10094;
+            </button>
+
+            <button id="next-slide" class="next">
+                &#10095;
+            </button>
+
+        </div>
 
         <section class="welcome">
             <h2>Welcome to Campus</h2>
@@ -72,5 +95,6 @@
         <p>2026</p>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>

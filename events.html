@@ -10,7 +10,13 @@
 <body>
 
     <header>
-        <h1>Campus</h1>
+        <h1>
+            <a href="index.html">
+                <img src="images/campus-logo.png"
+                     alt="Campus"
+                     class="campus-logo">
+            </a>
+        </h1>
         <p>Discover. Connect. Participate.</p>
 
         <nav>
@@ -30,42 +36,188 @@
 
         <p>Discover upcoming events at Piri Reis University.</p>
 
+        <section class="campus-map-section">
+            <h2>Interactive Campus Map</h2>
+            <p>Select a building to discover its demo events.</p>
+            <div class="campus-map-layout">
+                <div class="campus-map-image">
+                    <img src="images/events/campus-map.webp" width="414" height="585" usemap="#campus-map" alt="Piri Reis University campus plan">
+                    <map name="campus-map">
+                    <area shape="rect" coords="190,80,302,111" href="#map-info" id="area-A" alt="A - Education" title="A - Education">
+                    <area shape="rect" coords="190,117,276,143" href="#map-info" id="area-A1" alt="A1 - Multi Purpose Hall" title="A1 - Multi Purpose Hall">
+                    <area shape="rect" coords="190,146,302,174" href="#map-info" id="area-B" alt="B - Administration" title="B - Administration">
+                    <area shape="rect" coords="192,178,277,205" href="#map-info" id="area-B1" alt="B1 - Sport Facilities" title="B1 - Sport Facilities">
+                    <area shape="rect" coords="192,210,283,241" href="#map-info" id="area-C" alt="C - Dining Hall &amp; Library" title="C - Dining Hall &amp; Library">
+                    <area shape="rect" coords="133,147,173,226" href="#map-info" id="area-D1" alt="D1 - Education &amp; Laboratories" title="D1 - Education &amp; Laboratories">
+                    <area shape="rect" coords="133,228,173,301" href="#map-info" id="area-D2" alt="D2 - Education &amp; Laboratories" title="D2 - Education &amp; Laboratories">
+                    <area shape="rect" coords="137,305,184,360" href="#map-info" id="area-D3" alt="D3 - Training Pool" title="D3 - Training Pool">
+                    <area shape="rect" coords="100,394,250,436" href="#map-info" id="area-Waterfront" alt="Waterfront - Waterfront" title="Waterfront - Waterfront">
+                    </map>
+                </div>
+                <div class="campus-map-panel">
+                    <h3>Select a Campus Area</h3>
+                    <div class="map-area-buttons">
+                    <button type="button" data-area="A">A</button>
+                    <button type="button" data-area="A1">A1</button>
+                    <button type="button" data-area="B">B</button>
+                    <button type="button" data-area="B1">B1</button>
+                    <button type="button" data-area="C">C</button>
+                    <button type="button" data-area="D1">D1</button>
+                    <button type="button" data-area="D2">D2</button>
+                    <button type="button" data-area="D3">D3</button>
+                    <button type="button" data-area="Waterfront">Waterfront</button>
+                    </div>
+                    <div id="map-info" aria-live="polite">
+                        <p>Click a building or select its code to view events.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
         <div class="events">
 
-            <section class="event-card">
+            <section class="event-card" id="event-entrepreneurship">
+                <img class="event-image" src="images/events/entrepreneurship.jpg" alt="Entrepreneurship Workshop">
                 <h3>Entrepreneurship Workshop</h3>
+                <p>Explore business ideas and develop entrepreneurial skills through a practical workshop.</p>
+                <p><strong>Location:</strong> A1 - Multi Purpose Hall</p>
 
                 <p><strong>Club:</strong> Business and Entrepreneurship Club</p>
 
                 <p><strong>Date:</strong> December 2, 2026</p>
 
-                <p><strong>Participants:</strong> 35 / 100</p>
+                <p><strong>Participants:</strong> <span class="participant-count">35 / 100</span></p>
 
-                <button type="button">Join Event</button>
+                <button type="button" class="join-event">Join Event</button>
             </section>
 
-            <section class="event-card">
+            <section class="event-card" id="event-ai">
+                <img class="event-image" src="images/events/ai.jpg" alt="Introduction to Artificial Intelligence">
                 <h3>Introduction to Artificial Intelligence</h3>
+                <p>Learn the basic concepts of artificial intelligence and explore its applications.</p>
+                <p><strong>Location:</strong> D1 - Education &amp; Laboratories</p>
 
                 <p><strong>Club:</strong> IT Club</p>
 
                 <p><strong>Date:</strong> December 3, 2026</p>
 
-                <p><strong>Participants:</strong> 42 / 80</p>
+                <p><strong>Participants:</strong> <span class="participant-count">42 / 80</span></p>
 
-                <button type="button">Join Event</button>
+                <button type="button" class="join-event">Join Event</button>
             </section>
 
-            <section class="event-card">
+            <section class="event-card" id="event-sailing">
+                <img class="event-image" src="images/events/sailing.jpg" alt="Sailing Experience Day">
                 <h3>Sailing Experience Day</h3>
+                <p>Discover basic sailing techniques and experience maritime sports.</p>
+                <p><strong>Location:</strong> Waterfront - Waterfront</p>
 
                 <p><strong>Club:</strong> Sailing Club</p>
 
                 <p><strong>Date:</strong> December 4, 2026</p>
 
-                <p><strong>Participants:</strong> 20 / 40</p>
+                <p><strong>Participants:</strong> <span class="participant-count">20 / 40</span></p>
 
-                <button type="button">Join Event</button>
+                <button type="button" class="join-event">Join Event</button>
+            </section>
+
+            <section class="event-card" id="event-cybersecurity">
+                <img class="event-image" src="images/events/cybersecurity.jpg" alt="Cybersecurity Workshop">
+                <h3>Cybersecurity Workshop</h3>
+                <p>Learn basic cybersecurity concepts and explore ways to protect digital systems.</p>
+                <p><strong>Location:</strong> D1 - Education &amp; Laboratories</p>
+                <p><strong>Club:</strong> PRU-Tech Club</p>
+                <p><strong>Date:</strong> December 5, 2026</p>
+                <p><strong>Participants:</strong> <span class="participant-count">48 / 80</span></p>
+                <button type="button" class="join-event">Join Event</button>
+            </section>
+
+            <section class="event-card" id="event-finance">
+                <img class="event-image" src="images/events/finance.jpg" alt="Investment and Financial Literacy">
+                <h3>Investment and Financial Literacy</h3>
+                <p>Explore budgeting, investment concepts and financial decision-making.</p>
+                <p><strong>Location:</strong> A - Education</p>
+                <p><strong>Club:</strong> Economics and Finance Club</p>
+                <p><strong>Date:</strong> December 6, 2026</p>
+                <p><strong>Participants:</strong> <span class="participant-count">65 / 100</span></p>
+                <button type="button" class="join-event">Join Event</button>
+            </section>
+
+            <section class="event-card" id="event-robotics">
+                <img class="event-image" src="images/events/robotics.jpg" alt="Robotics Workshop">
+                <h3>Robotics Workshop</h3>
+                <p>Discover robotics through practical engineering activities.</p>
+                <p><strong>Location:</strong> D1 - Education &amp; Laboratories</p>
+                <p><strong>Club:</strong> Robotics Club</p>
+                <p><strong>Date:</strong> December 7, 2026</p>
+                <p><strong>Participants:</strong> <span class="participant-count">24 / 40</span></p>
+                <button type="button" class="join-event">Join Event</button>
+            </section>
+
+            <section class="event-card" id="event-music">
+                <img class="event-image" src="images/events/music.jpg" alt="Campus Music Festival">
+                <h3>Campus Music Festival</h3>
+                <p>Enjoy live music and performances by university students.</p>
+                <p><strong>Location:</strong> A1 - Multi Purpose Hall</p>
+                <p><strong>Club:</strong> Music Club</p>
+                <p><strong>Date:</strong> December 8, 2026</p>
+                <p><strong>Participants:</strong> <span class="participant-count">120 / 200</span></p>
+                <button type="button" class="join-event">Join Event</button>
+            </section>
+
+            <section class="event-card" id="event-art">
+                <img class="event-image" src="images/events/art.jpg" alt="Photography and Art Exhibition">
+                <h3>Photography and Art Exhibition</h3>
+                <p>Explore creative photography and artwork by students.</p>
+                <p><strong>Location:</strong> C - Dining Hall &amp; Library</p>
+                <p><strong>Club:</strong> Art Club</p>
+                <p><strong>Date:</strong> December 9, 2026</p>
+                <p><strong>Participants:</strong> <span class="participant-count">45 / 100</span></p>
+                <button type="button" class="join-event">Join Event</button>
+            </section>
+
+            <section class="event-card" id="event-fitness">
+                <img class="event-image" src="images/events/fitness.jpg" alt="Fitness and Training Day">
+                <h3>Fitness and Training Day</h3>
+                <p>Learn basic exercise techniques and participate in group training.</p>
+                <p><strong>Location:</strong> B1 - Sport Facilities</p>
+                <p><strong>Club:</strong> Martial Arts and Fitness Club</p>
+                <p><strong>Date:</strong> December 10, 2026</p>
+                <p><strong>Participants:</strong> <span class="participant-count">30 / 60</span></p>
+                <button type="button" class="join-event">Join Event</button>
+            </section>
+
+            <section class="event-card" id="event-maritime">
+                <img class="event-image" src="images/events/maritime.jpg" alt="Maritime Career Summit">
+                <h3>Maritime Career Summit</h3>
+                <p>Explore maritime career opportunities and industry perspectives.</p>
+                <p><strong>Location:</strong> A1 - Multi Purpose Hall</p>
+                <p><strong>Club:</strong> Maritime Club</p>
+                <p><strong>Date:</strong> December 11, 2026</p>
+                <p><strong>Participants:</strong> <span class="participant-count">85 / 150</span></p>
+                <button type="button" class="join-event">Join Event</button>
+            </section>
+
+            <section class="event-card" id="event-first-aid">
+                <img class="event-image" src="images/events/first-aid.jpg" alt="First Aid Training">
+                <h3>First Aid Training</h3>
+                <p>Learn basic first aid and emergency awareness skills.</p>
+                <p><strong>Location:</strong> D2 - Education &amp; Laboratories</p>
+                <p><strong>Club:</strong> Disaster Search and Rescue Club</p>
+                <p><strong>Date:</strong> December 12, 2026</p>
+                <p><strong>Participants:</strong> <span class="participant-count">32 / 50</span></p>
+                <button type="button" class="join-event">Join Event</button>
+            </section>
+
+            <section class="event-card" id="event-logistics">
+                <img class="event-image" src="images/events/logistics.jpg" alt="Supply Chain and Logistics Seminar">
+                <h3>Supply Chain and Logistics Seminar</h3>
+                <p>Discover supply chain operations and modern logistics practices.</p>
+                <p><strong>Location:</strong> D2 - Education &amp; Laboratories</p>
+                <p><strong>Club:</strong> Logistics Club</p>
+                <p><strong>Date:</strong> December 13, 2026</p>
+                <p><strong>Participants:</strong> <span class="participant-count">55 / 100</span></p>
+                <button type="button" class="join-event">Join Event</button>
             </section>
 
         </div>
@@ -80,5 +232,6 @@
         <p>2026</p>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>

@@ -10,7 +10,13 @@
 <body>
 
     <header>
-        <h1>Campus</h1>
+        <h1>
+            <a href="index.html">
+                <img src="images/campus-logo.png"
+                     alt="Campus"
+                     class="campus-logo">
+            </a>
+        </h1>
         <p>Discover. Connect. Participate.</p>
 
         <nav>
@@ -37,12 +43,12 @@
 
             <div class="stat-card">
                 <h3>Total Events</h3>
-                <p>3</p>
+                <p id="total-events">12</p>
             </div>
 
             <div class="stat-card">
                 <h3>Total Registrations</h3>
-                <p>97</p>
+                <p id="total-registrations">601</p>
             </div>
 
         </div>
@@ -62,44 +68,48 @@
                 </thead>
 
                 <tbody>
-                    <tr>
-                        <td>Entrepreneurship Workshop</td>
-                        <td>Business and Entrepreneurship Club</td>
-                        <td>35</td>
-                        <td>100</td>
-                        <td>Open</td>
-                    </tr>
-
-                    <tr>
-                        <td>Introduction to Artificial Intelligence</td>
-                        <td>IT Club</td>
-                        <td>42</td>
-                        <td>80</td>
-                        <td>Open</td>
-                    </tr>
-
-                    <tr>
-                        <td>Sailing Experience Day</td>
-                        <td>Sailing Club</td>
-                        <td>20</td>
-                        <td>40</td>
-                        <td>Open</td>
-                    </tr>
+                    <tr data-event="event-entrepreneurship"><td>Entrepreneurship Workshop</td><td>Business and Entrepreneurship Club</td><td class="registered">35</td><td>100</td><td class="event-status">Open</td></tr>
+                    <tr data-event="event-ai"><td>Introduction to Artificial Intelligence</td><td>IT Club</td><td class="registered">42</td><td>80</td><td class="event-status">Open</td></tr>
+                    <tr data-event="event-sailing"><td>Sailing Experience Day</td><td>Sailing Club</td><td class="registered">20</td><td>40</td><td class="event-status">Open</td></tr>
+                    <tr data-event="event-cybersecurity"><td>Cybersecurity Workshop</td><td>PRU-Tech Club</td><td class="registered">48</td><td>80</td><td class="event-status">Open</td></tr>
+                    <tr data-event="event-finance"><td>Investment and Financial Literacy</td><td>Economics and Finance Club</td><td class="registered">65</td><td>100</td><td class="event-status">Open</td></tr>
+                    <tr data-event="event-robotics"><td>Robotics Workshop</td><td>Robotics Club</td><td class="registered">24</td><td>40</td><td class="event-status">Open</td></tr>
+                    <tr data-event="event-music"><td>Campus Music Festival</td><td>Music Club</td><td class="registered">120</td><td>200</td><td class="event-status">Open</td></tr>
+                    <tr data-event="event-art"><td>Photography and Art Exhibition</td><td>Art Club</td><td class="registered">45</td><td>100</td><td class="event-status">Open</td></tr>
+                    <tr data-event="event-fitness"><td>Fitness and Training Day</td><td>Martial Arts and Fitness Club</td><td class="registered">30</td><td>60</td><td class="event-status">Open</td></tr>
+                    <tr data-event="event-maritime"><td>Maritime Career Summit</td><td>Maritime Club</td><td class="registered">85</td><td>150</td><td class="event-status">Open</td></tr>
+                    <tr data-event="event-first-aid"><td>First Aid Training</td><td>Disaster Search and Rescue Club</td><td class="registered">32</td><td>50</td><td class="event-status">Open</td></tr>
+                    <tr data-event="event-logistics"><td>Supply Chain and Logistics Seminar</td><td>Logistics Club</td><td class="registered">55</td><td>100</td><td class="event-status">Open</td></tr>
                 </tbody>
             </table>
         </section>
 
         <section class="capacity">
             <h2>Event Capacity</h2>
-
-            <p>Entrepreneurship Workshop (35/100)</p>
-            <progress value="35" max="100"></progress>
-
-            <p>Artificial Intelligence (42/80)</p>
-            <progress value="42" max="80"></progress>
-
-            <p>Sailing Experience Day (20/40)</p>
-            <progress value="20" max="40"></progress>
+            <p id="label-event-entrepreneurship">Entrepreneurship Workshop (35/100)</p>
+            <progress id="progress-event-entrepreneurship" value="35" max="100"></progress>
+            <p id="label-event-ai">Introduction to Artificial Intelligence (42/80)</p>
+            <progress id="progress-event-ai" value="42" max="80"></progress>
+            <p id="label-event-sailing">Sailing Experience Day (20/40)</p>
+            <progress id="progress-event-sailing" value="20" max="40"></progress>
+            <p id="label-event-cybersecurity">Cybersecurity Workshop (48/80)</p>
+            <progress id="progress-event-cybersecurity" value="48" max="80"></progress>
+            <p id="label-event-finance">Investment and Financial Literacy (65/100)</p>
+            <progress id="progress-event-finance" value="65" max="100"></progress>
+            <p id="label-event-robotics">Robotics Workshop (24/40)</p>
+            <progress id="progress-event-robotics" value="24" max="40"></progress>
+            <p id="label-event-music">Campus Music Festival (120/200)</p>
+            <progress id="progress-event-music" value="120" max="200"></progress>
+            <p id="label-event-art">Photography and Art Exhibition (45/100)</p>
+            <progress id="progress-event-art" value="45" max="100"></progress>
+            <p id="label-event-fitness">Fitness and Training Day (30/60)</p>
+            <progress id="progress-event-fitness" value="30" max="60"></progress>
+            <p id="label-event-maritime">Maritime Career Summit (85/150)</p>
+            <progress id="progress-event-maritime" value="85" max="150"></progress>
+            <p id="label-event-first-aid">First Aid Training (32/50)</p>
+            <progress id="progress-event-first-aid" value="32" max="50"></progress>
+            <p id="label-event-logistics">Supply Chain and Logistics Seminar (55/100)</p>
+            <progress id="progress-event-logistics" value="55" max="100"></progress>
         </section>
 
     </main>
@@ -112,5 +122,6 @@
         <p>2026</p>
     </footer>
 
+    <script src="script.js"></script>
 </body>
 </html>
